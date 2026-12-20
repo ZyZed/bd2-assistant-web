@@ -3650,7 +3650,38 @@
           "requirementNote": "沙拉和魅魔t3可以看对面站位来调技能顺序，pvp对装备要求较高"
         }
       ],
-      "battleFlow": null,
+      "battleFlow": {
+        "tempId": "523",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_621/497891/2026/7/21/21094801mt2k31qo.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_626/497891/2026/7/21/39822272mt2k4rgb.png",
